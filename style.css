@@ -69,9 +69,20 @@ nav {
 /* Header */
 header {
     background-color: var(--secondary);
-    padding: 80px 0;
+    padding: 60px 0;
     text-align: center;
     border-bottom: 1px solid #ddd;
+}
+
+.hero-image-container {
+    margin-bottom: 30px;
+}
+
+.hero-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
 }
 
 header h1 {
